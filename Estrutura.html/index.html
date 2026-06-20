@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Meu primeiro site - IFPI</title>
+    </head>
+<body>
+     <header>
+        <h1>Portfólio - Vitor Gabriel</h1>
+         <nav>
+             <a href="#sobre mim">Sobre mim</a>
+             <a href="#contato">Contato</a>
+        </nav>
+    </header>
+    <main>
+         <section id="sobre mim">
+            <h2>Sobre mim</h2>
+            <p>Escolhi o curso de front-end porque gosto de criar interfaces;<br> Acredito que o design e a funcionalidade tem que está em harmonias.</p>
+            <img src="../imagem/download.jpeg" alt="mente pensante"><br>
+         </section>
+         <a href="https://www.ifpi.edu.br/"> clique aqui para acessar o site do IFPI</a><br>
+       <section id="contato">
+            <h2>Contato</h2>
+            <form action="../Estrutura.html/index.html" method="post">
+                <label for="name">Nome:</label><br>
+                <input type="text" id="name" name="name" placeholder="Digite seu nome"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Digite seu email" required><br>
+
+                <label for="message">Mensagem:</label><br>
+                <textarea id="message" name="message" placeholder="Digite sua mensagem"></textarea><br><br>
+                
+                <label for="seleção">Qual o tipo de assunto?</label><br>
+                <select id="seleção" name="assunto" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="1">Dúvida</option>
+                    <optionion value="2">Sugestão</optionion>
+                    <option value="3">suporte</option>
+                </select><br><br>
+                    
+                <button type="submit">Enviar</button>
+            </form>
+        </section>           
+    </main>
+     <footer>
+        <p>2026 - desemvolvido no IFPI</p>
+    </footer>
+</body>
+</html>
